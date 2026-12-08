@@ -17,7 +17,7 @@ Clone into your project's `Plugins` folder. The folder must be named `UE5_Shoote
 because the Blueprints reference that plugin name.
 
 ```
-git clone <repository-url> Plugins/UE5_Shooter
+git clone https://github.com/YyepPo/UE5-Interaction-System.git Plugins/UE5_Shooter
 ```
 
 Then regenerate project files and build. The project needs to be a C++ project.
