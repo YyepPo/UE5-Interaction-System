@@ -118,7 +118,9 @@ The gameplay tags ship with the plugin in `Config/Tags`.
 2. Bind your interact input action to `InteractStarted` (key down), `UpdateInteraction`
    (while held), `InteractionCompleted` (key up) and `InteractionCancelled`.
 3. If conditions need tags on the player, use `Shooter_Pawn` as the parent class, or
-   implement Unreal's `GameplayTagAssetInterface`.
+   implement Unreal's `GameplayTagAssetInterface` (C++ only).
+4. To show the prompt, create `WBP_OverlayWidget` in your player controller and add it to
+   the viewport. The prompt looks for the `InteractorComponent` on the owning player's pawn.
 
 ## Make something interactable
 
@@ -127,6 +129,9 @@ The gameplay tags ship with the plugin in `Config/Tags`.
 2. Add one or more entries to `InteractionOptions`.
 3. Implement `InteractableReceiver` and react in `HandleInteraction`. The option's tag says
    which one ran.
+
+Detection only finds actors with collision of a type listed in `SphereObjectTypes` on the
+interactor: WorldDynamic, PhysicsBody and Pawn by default. WorldStatic is not included.
 
 ## Not included
 
@@ -143,9 +148,11 @@ The character, player controller and interact input action are not included eith
 ## Documentation
 
 [InteractionSystemArchitecture.md](Source/UE5_Shooter/InteractionSystem/InteractionSystemArchitecture.md)
-is the longer technical breakdown of the design.
+is the longer technical breakdown of the design. It was written before the tap trigger,
+state tags and multiple options, so this README is the reference for those.
 
 ## License
 
-[MIT](LICENSE). You can use, change and share the code, including in commercial projects,
-as long as you keep the copyright notice.
+[MIT](LICENSE) for the source code and the author's own Blueprints and materials. You can
+use, change and share them, including in commercial projects, as long as you keep the
+copyright notice. The icon textures may have their own terms and are not covered.
