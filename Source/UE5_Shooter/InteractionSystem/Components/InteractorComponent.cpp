@@ -378,7 +378,6 @@ FInteractionDisplayData UInteractorComponent::MakeDisplayData(const UInteractabl
 
 	if (Option.Trigger != nullptr)
 	{
-		InteractionDisplayData.InteractionOptionDisplayText = Option.Trigger->GetPromptText();
 		InteractionDisplayData.InteractionTriggerType = Option.Trigger->GetTriggerType();
 	}
 

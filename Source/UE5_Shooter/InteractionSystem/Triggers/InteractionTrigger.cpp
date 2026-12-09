@@ -43,11 +43,6 @@ EInteractionTriggerState UInteractionTrigger::TickTrigger_Implementation(FIntera
 	return EInteractionTriggerState::None;
 }
 
-FText UInteractionTrigger::GetPromptText()
-{
-	return PromptText;
-}
-
 void UInteractionTrigger::ResetTrigger_Implementation(FInteractionTriggerRuntimeState& RuntimeState) const
 {
 	RuntimeState.Reset();

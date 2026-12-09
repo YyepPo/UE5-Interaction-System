@@ -51,9 +51,6 @@ public:
 	virtual EInteractionTriggerState TickTrigger_Implementation(FInteractionTriggerRuntimeState& RuntimeState,
 		float DeltaTime);
 	
-	UFUNCTION(BlueprintCallable,BlueprintPure, Category = "UI")
-	virtual FText GetPromptText();
-	
 	UFUNCTION(BlueprintCallable, BlueprintNativeEvent, Category = "UI")
 	EActionTriggerType GetTriggerType() const;
 	virtual EActionTriggerType GetTriggerType_Implementation() const { return EActionTriggerType::ETP_None; }
@@ -65,11 +62,5 @@ public:
 	/** Compatibility helper for older call sites. New code should use Start/Update/StopTrigger. */
 	UE_DEPRECATED(5.4, "Use StartTrigger/UpdateTrigger/StopTrigger with interactor-owned runtime state.")
 	virtual bool IsTriggered(AActor* Interactor, AActor* Item, float DeltaTime);
-	
-protected:
 
-	UPROPERTY(EditAnywhere,BlueprintReadOnly,Category = "UI")
-	FText PromptText = FText::FromString(TEXT("Prompt Text"));
-
-	
 };

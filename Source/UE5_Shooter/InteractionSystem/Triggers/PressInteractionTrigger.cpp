@@ -2,7 +2,7 @@
 
 UPressInteractionTrigger::UPressInteractionTrigger()
 {
-	PromptText = FText::FromString("Press");
+	
 }
 
 EInteractionTriggerState UPressInteractionTrigger::StartTrigger_Implementation(

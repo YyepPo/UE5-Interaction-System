@@ -2,7 +2,7 @@
 
 UMashTrigger::UMashTrigger()
 {
-	PromptText = FText::FromString("Mash");
+	
 }
 
 EInteractionTriggerState UMashTrigger::StartTrigger_Implementation(

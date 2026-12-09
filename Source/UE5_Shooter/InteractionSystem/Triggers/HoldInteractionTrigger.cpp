@@ -2,7 +2,7 @@
 
 UHoldInteractionTrigger::UHoldInteractionTrigger()
 {
-	PromptText = FText::FromString("Hold");
+	
 }
 
 EInteractionTriggerState UHoldInteractionTrigger::StartTrigger_Implementation(

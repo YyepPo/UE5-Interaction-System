@@ -5,7 +5,7 @@
 
 UTapInteractionTrigger::UTapInteractionTrigger()
 {
-	PromptText = NSLOCTEXT("InteractionSystem", "TapPrompt", "Press");
+
 }
 
 EInteractionTriggerState UTapInteractionTrigger::StartTrigger_Implementation(
